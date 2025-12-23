@@ -1,0 +1,34 @@
+ALEX JOHNSON
+Data Analyst
+alex.johnson@email.com
+
+SUMMARY
+Data analyst with 2 years of experience in business intelligence and reporting. Strong Excel and SQL skills with basic Python knowledge.
+
+SKILLS
+- Microsoft Excel (Advanced)
+- SQL queries
+- Power BI, Tableau
+- Basic Python
+- Data visualization
+- Report generation
+
+EXPERIENCE
+
+Data Analyst | Finance Corp | 2022 - Present
+- Create weekly and monthly business reports
+- Analyze sales data and trends
+- Build dashboards in Power BI
+- Write SQL queries for data extraction
+
+Business Analyst Intern | Corp Services | 2021 - 2022
+- Assisted with data entry and validation
+- Created Excel spreadsheets for tracking
+- Learned SQL basics
+- Supported senior analysts with research
+
+EDUCATION
+Bachelor in Business Administration | Community University | 2021
+
+HOBBIES
+Reading, hiking, photography

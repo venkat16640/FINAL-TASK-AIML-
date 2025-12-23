@@ -1,0 +1,34 @@
+JANE SMITH
+Full Stack Developer
+Contact: jane.smith@email.com | (555) 987-6543
+
+ABOUT ME
+Motivated software developer with 4 years of experience in web development. Passionate about creating user-friendly applications and learning new technologies.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, HTML, CSS
+Frameworks: React, Node.js, Express, Django
+Databases: MySQL, MongoDB
+Cloud: AWS basics, Heroku
+Tools: Git, VS Code, Postman
+
+WORK EXPERIENCE
+
+Full Stack Developer | WebDev Agency | 2021 - Present
+- Develop responsive web applications using React and Node.js
+- Create REST APIs with Express and Django
+- Collaborate with design team on UI/UX improvements
+- Deploy applications on AWS and Heroku
+
+Junior Web Developer | Digital Solutions | 2019 - 2021
+- Built frontend components using HTML, CSS, JavaScript
+- Assisted in backend development with Python
+- Fixed bugs and improved application performance
+- Participated in daily standups and sprint planning
+
+EDUCATION
+Bachelor of Science in Information Technology | City College | 2019
+
+PROJECTS
+- E-commerce Platform: Built full-stack shopping website with React and Node.js
+- Task Manager App: Created productivity app with real-time updates

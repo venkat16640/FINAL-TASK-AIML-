@@ -1,0 +1,41 @@
+JOHN DOE
+Senior Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567 | LinkedIn: linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Python developer with 7+ years of experience in building scalable web applications and APIs. Strong background in machine learning, data science, and cloud technologies.
+
+SKILLS
+- Programming: Python, JavaScript, SQL, Bash
+- Frameworks: Flask, Django, FastAPI, React
+- Databases: PostgreSQL, MySQL, MongoDB, Redis
+- Cloud: AWS (EC2, S3, Lambda), Docker, Kubernetes
+- ML/AI: scikit-learn, TensorFlow, PyTorch, Pandas, NumPy
+- Tools: Git, Jenkins, CI/CD, Jira, Agile/Scrum
+
+EXPERIENCE
+
+Senior Python Developer | Tech Corp Inc. | 2020 - Present
+- Designed and implemented RESTful APIs serving 1M+ daily requests
+- Built machine learning pipelines for recommendation systems
+- Led migration from monolith to microservices architecture
+- Mentored team of 5 junior developers
+
+Python Developer | DataTech Solutions | 2017 - 2020
+- Developed Flask-based web applications for data analytics
+- Implemented ETL pipelines using Python and Apache Airflow
+- Created NLP models for text classification with 95% accuracy
+- Optimized database queries reducing response time by 60%
+
+Junior Developer | StartupXYZ | 2015 - 2017
+- Built backend services using Python and Django
+- Collaborated with frontend team on REST API integration
+- Participated in code reviews and agile ceremonies
+
+EDUCATION
+Master of Science in Computer Science | State University | 2015
+Bachelor of Science in Computer Engineering | Tech University | 2013
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Google Cloud Professional Data Engineer

@@ -1,0 +1,39 @@
+Senior Python Developer
+
+Location: Remote
+Type: Full-time
+
+About the Role:
+We are looking for an experienced Senior Python Developer to join our growing engineering team. You will be responsible for designing, developing, and maintaining scalable backend systems and APIs.
+
+Requirements:
+- 5+ years of experience in Python development
+- Strong experience with Flask or Django web frameworks
+- Proficiency in SQL databases (PostgreSQL, MySQL) and NoSQL (MongoDB, Redis)
+- Experience with RESTful API design and implementation
+- Knowledge of machine learning libraries (scikit-learn, TensorFlow, PyTorch)
+- Familiarity with cloud platforms (AWS, GCP, or Azure)
+- Experience with Docker and Kubernetes
+- Strong understanding of software design patterns and best practices
+- Excellent problem-solving and communication skills
+
+Nice to Have:
+- Experience with NLP and natural language processing
+- Knowledge of data science and analytics tools (Pandas, NumPy)
+- Contributions to open-source projects
+- Experience with CI/CD pipelines (Jenkins, GitHub Actions)
+
+Responsibilities:
+- Design and implement robust backend services and APIs
+- Write clean, maintainable, and well-documented code
+- Collaborate with frontend developers and product managers
+- Participate in code reviews and mentor junior developers
+- Optimize application performance and scalability
+- Contribute to architectural decisions and technical planning
+
+Benefits:
+- Competitive salary and equity
+- Health, dental, and vision insurance
+- Flexible work hours and remote work options
+- Professional development budget
+- Team events and company retreats
